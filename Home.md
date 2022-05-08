@@ -24,3 +24,13 @@ Welcome to the ePaperClock wiki!
 - Температуру
 - Дату
 - День недели
+
+### Шрифт для дисплея
+Шрифт готовился вручную, отрисовывалась каждая цифра. Для этого была написана тулза, конвертирующая пиксель в hex код, который используется в файле шрифта, например [font72.cpp](https://github.com/qwinmen/ePaperClock/blob/master/eClock/font72.cpp). Внешний вид рабочего окна тулзы:
+![Тулза](https://github.com/qwinmen/ePaperClock/blob/master/Wiki/ePaperFontCreator%20tools.PNG)
+
+Исходники расположены в репозитории [ePaperFontCreator](https://github.com/qwinmen/ePaperFontCreator)
+
+
+
+
